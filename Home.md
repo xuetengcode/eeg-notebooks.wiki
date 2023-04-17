@@ -9,5 +9,7 @@ conda activate eeg_experiments
 go to the updated package folder
 
 ```
+git clone https://github.com/xuetengcode/eeg-notebooks.git
+cd <to eeg-nootbooks folder>
 pip install -e .
 ```
