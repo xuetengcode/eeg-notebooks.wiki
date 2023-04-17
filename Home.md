@@ -13,3 +13,8 @@ git clone https://github.com/xuetengcode/eeg-notebooks.git
 cd <to eeg-nootbooks folder>
 pip install -e .
 ```
+
+Then, turn on your device 
+```
+eegnb runexp -ip
+```
